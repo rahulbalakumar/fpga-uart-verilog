@@ -36,8 +36,7 @@ uart-fpga/
 │   ├── uart.v                  # Top level UART module
 │   ├── uart_tx.v               # UART Transmitter
 │   ├── uart_rx.v               # UART Receiver
-│   ├── uart_top_loopback.v     # Single FPGA loopback test
-│   ├── uart_top_two_fpga.v     # Two FPGA communication
+│   ├── uart_top.v              # FPGA top level wrapper
 │   └── seg7_decoder.v          # 7 Segment display decoder
 ├── sim/
 │   └── uart_tb.v               # Testbench
@@ -142,7 +141,7 @@ gtkwave uart_wave.vcd
 ## FPGA Implementation
 
 ### Single Board (Loopback Test)
-Use `rtl/uart_top_loopback.v` — TX is connected directly to RX internally.
+Use `rtl/uart_top.v` — TX is connected directly to RX internally.
 
 **How to use:**
 1. Set DIP switches to desired 4-bit value (e.g. `0101`)
@@ -170,7 +169,7 @@ derive_clock_uncertainty
 
 ## Two FPGA Communication
 
-Use `rtl/uart_top_two_fpga.v` for communicating between two FPGA boards.
+Use `rtl/uart_top.v` for communicating between two FPGA boards.
 
 ### Physical Connections
 ```
@@ -228,8 +227,7 @@ The core UART RTL files (`uart.v`, `uart_tx.v`, `uart_rx.v`) are sourced from:
 - **License:** MIT
 
 The following files were developed as part of this assignment:
-- `uart_top_loopback.v` — Single FPGA loopback wrapper
-- `uart_top_two_fpga.v` — Two FPGA communication wrapper
+- `uart_top.v` — FPGA top level wrapper
 - `seg7_decoder.v` — 7 segment display decoder
 - `uart_tb.v` — Simulation testbench
 
