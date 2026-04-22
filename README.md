@@ -54,7 +54,7 @@ uart-fpga/
 ```
  _____      ___________________________________________      _____
       |    |                                           |    |
-      |    | D0 | D1 | D2 | D3 | D4 | D5 | D6 | D7   |    |
+      |    | D0 | D1 | D2 | D3 | D4 | D5 | D6 | D7     |    |
       |____|                                           |____|
 
 IDLE  START        8 DATA BITS (LSB first)             STOP  IDLE
