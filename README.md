@@ -13,6 +13,7 @@ A complete UART (Universal Asynchronous Receiver Transmitter) implementation in 
 - [Simulation](#simulation)
 - [FPGA Implementation](#fpga-implementation)
 - [Two FPGA Communication](#two-fpga-communication)
+- [Credits](#credits)
 
 ---
 
@@ -215,6 +216,22 @@ GND pin  ─────────────────  GND pin
 |---|---|
 | `rx_frame_error` | Stop bit was LOW instead of HIGH |
 | `rx_overrun_error` | New byte arrived before previous was read |
+
+---
+
+## Credits
+
+The core UART RTL files (`uart.v`, `uart_tx.v`, `uart_rx.v`) are sourced from:
+
+- **Author:** Alex Forencich
+- **Repository:** [verilog-uart](https://github.com/alexforencich/verilog-uart)
+- **License:** MIT
+
+The following files were developed as part of this assignment:
+- `uart_top_loopback.v` — Single FPGA loopback wrapper
+- `uart_top_two_fpga.v` — Two FPGA communication wrapper
+- `seg7_decoder.v` — 7 segment display decoder
+- `uart_tb.v` — Simulation testbench
 
 ---
 
